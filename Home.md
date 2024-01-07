@@ -12,4 +12,4 @@ Welcome to the what-for-dinner wiki!
 @vite(['resources/js/recipe/recipe-card.js'])
 ```
 
-⭐️_デプロイ時どうなる？_
+⭐️ _デプロイ時どうなる？_
